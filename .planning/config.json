@@ -1,4 +1,13 @@
 {
+  "model_profile": "inherit",
+  "model_overrides": {
+    "gsd-codebase-mapper": "haiku",
+    "gsd-intel-updater": "haiku",
+    "gsd-doc-writer": "sonnet",
+    "gsd-doc-verifier": "sonnet",
+    "gsd-pattern-mapper": "sonnet",
+    "gsd-research-synthesizer": "sonnet"
+  },
   "workflow": {
     "use_worktrees": false,
     "_auto_chain_active": false
